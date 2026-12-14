@@ -1,0 +1,16 @@
+cd ~/Desktop/uz-air-bot
+cat > .gitignore <<'EOF'
+target/
+*.class
+*.jar
+users.txt
+users.txt.tmp
+*.env
+.env
+*.key
+*.pem
+.idea/
+*.iml
+.vscode/
+.DS_Store
+EOF
